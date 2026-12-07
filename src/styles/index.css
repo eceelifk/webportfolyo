@@ -1,6 +1,4 @@
-/* =========================================
-   Toz Pembe (Dusty Pink) Light & Dark Tema
-   ========================================= */
+
 :root {
   --bg-primary: #fdf7f9;
   --bg-secondary: #f8ecf0;
@@ -41,7 +39,6 @@
   --success-border: #2e523c;
 }
 
-/* Reset & Temel */
 *,
 *::before,
 *::after {
