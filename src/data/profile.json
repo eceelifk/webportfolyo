@@ -1,0 +1,91 @@
+{
+  "name": "Elif Kavak",
+  "title": "Bilgisayar Mühendisliği Öğrencisi",
+  "titleEn": "Computer Engineering Student",
+  "slogan": "Analitik düşünen, yaratıcı ve detaylara önem veren yazılım geliştirici adayı.",
+  "sloganEn": "An analytical, creative, and detail-oriented aspiring software engineer.",
+  "bio": "Bilgisayar Mühendisliği 3. sınıf öğrencisi olarak yazılım geliştirme alanındaki becerilerimi sürekli geliştirmeye odaklanıyorum. Analitik düşünebilen, yaratıcı ve detaylara önem veren bir mühendis adayı olarak, teknik bilgilerimi gerçek dünya projelerinde uygulayabileceğim bir staj fırsatı arıyorum.",
+  "bioEn": "As a 3rd-year Computer Engineering student, I focus on continuously improving my software development skills. As an analytical, creative, and detail-oriented engineering candidate, I am looking for an internship opportunity where I can apply my technical knowledge to real-world projects.",
+  "avatar": "/images/avatar.jpg",
+  "email": "kavakelif756@gmail.com",
+  "phone": "+90 536 217 13 73",
+  "location": "İstanbul, Türkiye",
+  "locationEn": "Istanbul, Turkey",
+  "social": {
+    "github": "https://github.com/eceelifk",
+    "linkedin": "https://www.linkedin.com/in/elif-ece-kavak-4a4481303",
+    "twitter": ""
+  },
+  "cvFile": "/Elif_Kavak_CV.pdf",
+  "education": [
+    {
+      "school": "İstanbul Rumeli Üniversitesi",
+      "schoolEn": "Istanbul Rumeli University",
+      "department": "Bilgisayar Mühendisliği (Lisans)",
+      "departmentEn": "Computer Engineering (B.Sc.)",
+      "years": "2023 - 2027",
+      "description": "Algoritma ve Veri Yapıları, Nesne Yönelimli Programlama, Web Teknolojileri, Veritabanı Yönetimi ve Yapay Zeka odaklı lisans eğitimi.",
+      "descriptionEn": "Undergraduate education focusing on Algorithms and Data Structures, Object-Oriented Programming, Web Technologies, Database Management, and Artificial Intelligence."
+    }
+  ],
+  "experience": [
+    {
+      "role": "AI Innovators Summer Internship Programı",
+      "roleEn": "AI Innovators Summer Internship Program",
+      "company": "Microsoft",
+      "years": "6 Temmuz 2026 - 1 Eylül 2026",
+      "yearsEn": "July 6, 2026 - September 1, 2026",
+      "description": "Yapay zeka, makine öğrenimi ve modern yazılım geliştirme pratikleri üzerine yoğun staj ve proje geliştirme programı.",
+      "descriptionEn": "Intensive internship and project development program focused on artificial intelligence, machine learning, and modern software engineering practices."
+    }
+  ],
+  "certificates": [
+    {
+      "tr": "2024 – BTK Akademi – Python Programlama",
+      "en": "2024 – BTK Academy – Python Programming"
+    },
+    {
+      "tr": "2024 – BTK Akademi – C Programlama",
+      "en": "2024 – BTK Academy – C Programming"
+    },
+    {
+      "tr": "2025 – BTK Akademi – Java Programlama",
+      "en": "2025 – BTK Academy – Java Programming"
+    },
+    {
+      "tr": "2025 – BTK Akademi – C++ Programlama",
+      "en": "2025 – BTK Academy – C++ Programming"
+    },
+    {
+      "tr": "2025 – Talent Coders – Siber Güvenlik Kampı",
+      "en": "2025 – Talent Coders – Cyber Security Camp"
+    },
+    {
+      "tr": "2025 – Talent Coders – Tech Camp",
+      "en": "2025 – Talent Coders – Tech Camp"
+    },
+    {
+      "tr": "2026 – İstanbul Veri Topluluğu – Power BI Training Programı",
+      "en": "2026 – Istanbul Data Community – Power BI Training Program"
+    },
+    {
+      "tr": "2026 – BTK Akademi – Derin Öğrenmeye Giriş",
+      "en": "2026 – BTK Academy – Introduction to Deep Learning"
+    },
+    {
+      "tr": "2026 – BTK Akademi – Makine Öğrenimi",
+      "en": "2026 – BTK Academy – Machine Learning"
+    },
+    {
+      "tr": "2026 – Microsoft AI Innovators Internship Program – Program Tamamlama Sertifikası",
+      "en": "2026 – Microsoft AI Innovators Internship Program – Completion Certificate"
+    }
+  ],
+  "interests": [
+    { "tr": "Yapay Zeka & Veri Bilimi", "en": "AI & Data Science" },
+    { "tr": "Web Uygulama Geliştirme", "en": "Web Application Development" },
+    { "tr": "Algoritma ve Veri Yapıları", "en": "Algorithms & Data Structures" },
+    { "tr": "Veritabanı Tasarımı", "en": "Database Design" },
+    { "tr": "Ağ Güvenliği ve Mimarisi", "en": "Network Security & Architecture" }
+  ]
+}

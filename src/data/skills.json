@@ -1,0 +1,42 @@
+[
+  {
+    "category": "Frontend",
+    "categoryEn": "Frontend",
+    "items": [
+      { "name": "React.js", "level": 88, "icon": "react" },
+      { "name": "JavaScript (ES6+)", "level": 85, "icon": "javascript" },
+      { "name": "HTML5 & CSS3", "level": 92, "icon": "html" },
+      { "name": "Tailwind CSS", "level": 85, "icon": "tailwind" }
+    ]
+  },
+  {
+    "category": "Backend & Veritabanı",
+    "categoryEn": "Backend & Database",
+    "items": [
+      { "name": "Node.js / Express.js", "level": 80, "icon": "node" },
+      { "name": "Java", "level": 78, "icon": "java" },
+      { "name": "SQL (MS SQL Server / MySQL)", "level": 85, "icon": "sql" },
+      { "name": "MongoDB", "level": 76, "icon": "mongodb" }
+    ]
+  },
+  {
+    "category": "Yapay Zeka & Veri Bilimi",
+    "categoryEn": "AI & Data Science",
+    "items": [
+      { "name": "Python", "level": 90, "icon": "python" },
+      { "name": "PyTorch", "level": 78, "icon": "pytorch" },
+      { "name": "Scikit-learn & XGBoost", "level": 82, "icon": "scikitlearn" },
+      { "name": "Pandas & NumPy", "level": 86, "icon": "pandas" }
+    ]
+  },
+  {
+    "category": "Araçlar & Sistemler",
+    "categoryEn": "Tools & Systems",
+    "items": [
+      { "name": "Git & GitHub", "level": 86, "icon": "git" },
+      { "name": "VS Code", "level": 92, "icon": "vscode" },
+      { "name": "C / C++", "level": 75, "icon": "cpp" },
+      { "name": "Cisco Packet Tracer", "level": 80, "icon": "cisco" }
+    ]
+  }
+]

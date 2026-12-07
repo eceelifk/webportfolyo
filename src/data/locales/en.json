@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "downloadCV": "Download CV",
+    "viewProjects": "View Projects"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Learn more about my education, experience, and areas of interest.",
+    "bioTitle": "Biography",
+    "educationTitle": "Education",
+    "experienceTitle": "Experience",
+    "certificatesTitle": "Certificates",
+    "interestsTitle": "Interests & Hobbies"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Programming languages, frameworks, and tools I work with."
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Software, AI, database, and networking projects I have built.",
+    "all": "All",
+    "categoryLabel": "Category",
+    "techLabel": "Technology",
+    "details": "View Details",
+    "github": "GitHub",
+    "demo": "Live Demo",
+    "technologies": "Technologies Used",
+    "close": "Close",
+    "empty": "No projects match the selected filter."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Feel free to reach out for internships, projects, or collaboration.",
+    "infoTitle": "Contact Information",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "socialTitle": "Social Media",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "email": "Email",
+      "emailPlaceholder": "example@email.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "Message subject",
+      "message": "Message",
+      "messagePlaceholder": "Write your message here...",
+      "submit": "Send Message",
+      "success": "Your message has been sent successfully! I will get back to you soon.",
+      "errors": {
+        "nameRequired": "Please enter your full name.",
+        "emailRequired": "Please enter your email address.",
+        "emailInvalid": "Please enter a valid email address.",
+        "subjectRequired": "Please enter a subject.",
+        "messageRequired": "Please write a message (at least 10 characters)."
+      }
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "theme": {
+    "toDark": "Switch to dark theme",
+    "toLight": "Switch to light theme"
+  }
+}

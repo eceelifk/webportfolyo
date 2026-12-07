@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımda",
+    "skills": "Yetenekler",
+    "projects": "Projeler",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "greeting": "Merhaba, ben",
+    "downloadCV": "CV İndir",
+    "viewProjects": "Projelerimi İncele"
+  },
+  "about": {
+    "title": "Hakkımda",
+    "subtitle": "Eğitimim, deneyimim ve ilgi alanlarım hakkında daha fazla bilgi.",
+    "bioTitle": "Biyografi",
+    "educationTitle": "Eğitim",
+    "experienceTitle": "Deneyim",
+    "certificatesTitle": "Sertifikalar",
+    "interestsTitle": "İlgi Alanları ve Hobiler"
+  },
+  "skills": {
+    "title": "Yetenekler",
+    "subtitle": "Kullandığım programlama dilleri, framework'ler ve teknik araçlar."
+  },
+  "projects": {
+    "title": "Projeler",
+    "subtitle": "Geliştirdiğim yazılım, yapay zeka, veritabanı ve ağ projeleri.",
+    "all": "Tümü",
+    "categoryLabel": "Kategori",
+    "techLabel": "Teknoloji",
+    "details": "Detayları Gör",
+    "github": "GitHub",
+    "demo": "Canlı Demo",
+    "technologies": "Kullanılan Teknolojiler",
+    "close": "Kapat",
+    "empty": "Seçilen filtreye uygun proje bulunamadı."
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Staj, proje veya iş birliği için benimle iletişime geçebilirsiniz.",
+    "infoTitle": "İletişim Bilgileri",
+    "emailLabel": "E-posta",
+    "phoneLabel": "Telefon",
+    "locationLabel": "Konum",
+    "socialTitle": "Sosyal Medya",
+    "form": {
+      "name": "Ad Soyad",
+      "namePlaceholder": "Adınızı ve soyadınızı girin",
+      "email": "E-posta",
+      "emailPlaceholder": "ornek@eposta.com",
+      "subject": "Konu",
+      "subjectPlaceholder": "Mesaj konusu",
+      "message": "Mesaj",
+      "messagePlaceholder": "Mesajınızı buraya yazın...",
+      "submit": "Mesaj Gönder",
+      "success": "Mesajınız başarıyla gönderildi! En kısa sürede dönüş yapacağım.",
+      "errors": {
+        "nameRequired": "Lütfen adınızı ve soyadınızı girin.",
+        "emailRequired": "Lütfen e-posta adresinizi girin.",
+        "emailInvalid": "Geçerli bir e-posta adresi girin.",
+        "subjectRequired": "Lütfen bir konu belirtin.",
+        "messageRequired": "Lütfen mesajınızı yazın (en az 10 karakter)."
+      }
+    }
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır."
+  },
+  "theme": {
+    "toDark": "Karanlık temaya geç",
+    "toLight": "Aydınlık temaya geç"
+  }
+}
